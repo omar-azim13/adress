@@ -1,0 +1,97 @@
+html, body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+    background-image: url("https://cdn.pixabay.com/photo/2021/04/16/11/08/contact-book-6183291_1280.png");
+    background-size: 380px;
+}
+
+.container {
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin: 20px auto;
+    padding: 20px;
+}
+
+body {
+    margin: 0 auto;
+    max-width: 1000px;
+    background: #026264;
+}
+
+h1 {
+    margin: 0;
+    color: white;
+}
+
+th {
+    color: white;
+    padding: 10px 20px;
+}
+
+td {
+    padding: 0px 7px;
+    text-align: left;
+    border: 1px solid #ccc;
+}
+
+thead {
+    background: #2b31ee;
+    color: white;
+    line-height: 20px;
+}
+
+footer, header {
+    background-color: #026264;
+    padding: 10px 20px;
+    color: white;
+    text-align: center;
+    border-radius: 5px;
+}
+
+footer {
+    margin-top: 20px;
+    line-height: 40px;
+}
+
+footer p {
+    font-size: 18px;
+}
+
+#new-contact, #contact-display {
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 10px;
+}
+
+div {
+    margin-bottom: 15px;
+}
+
+ul {
+    list-style-type: none;
+}
+
+label {
+    display: inline-block;
+    width: 120px;
+    text-align: right;
+}
+
+button {
+    padding: 10px 20px;
+    border-radius: 5px;
+    background: #026264;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background: blue;
+}
